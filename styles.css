@@ -1,0 +1,192 @@
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:#0f172a;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-circle{
+    width:40px;
+    height:40px;
+    background:#3b82f6;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+.menu-btn{
+    font-size:28px;
+    cursor:pointer;
+    display:block;
+}
+
+/* NAVIGATION */
+nav{
+    display:none;
+    background:#1e293b;
+}
+
+nav ul{
+    list-style:none;
+}
+
+nav ul li{
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:15px;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(
+    135deg,
+    #3b82f6,
+    #2563eb
+    );
+    color:white;
+}
+
+.hero h1{
+    font-size:2rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+/* SECTION */
+section{
+    padding:40px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+/* COURSES */
+.course-container{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ABOUT */
+.about{
+    background:white;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    color:#2563eb;
+    text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* LANDSCAPE / LAPTOP VIEW */
+@media (min-width:768px){
+
+.menu-btn{
+    display:none;
+}
+
+nav{
+    display:block !important;
+    background:none;
+}
+
+header{
+    padding:20px 50px;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    border:none;
+}
+
+.hero{
+    padding:100px 40px;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.course-container{
+    grid-template-columns:
+    repeat(3,1fr);
+}
+
+section{
+    padding:60px 50px;
+}
+}
+</style>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CodeTech Academy</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-circle {
+            width: 40px;
+            height: 40px;
+            background: #3b82f6;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .logo h2 {
+            font-size: 22px;
+        }
+
+        .menu-btn {
+            font-size: 28px;
+            cursor: pointer;
+            display: block;
+        }
+
+        /* NAVIGATION */
+        nav {
+            display: none;
+            background: #1e293b;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 15px;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(
+            135deg,
+            #3b82f6,
+            #2563eb
+            );
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #2563eb;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        /* SECTION */
+        section {
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* COURSES */
+        .course-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* ABOUT */
+        .about {
+            background: white;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+        }
+
+        .contact a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* LANDSCAPE / LAPTOP VIEW */
+@media (min-width:768px) {
+
+            .menu-btn {
+                display: none;
+            }
+
+            nav {
+                display: block !important;
+                background: none;
+            }
+
+            header {
+                padding: 20px 50px;
+            }
+
+            nav ul {
+                display: flex;
+                gap: 20px;
+            }
+
+            nav ul li {
+                border: none;
+            }
+
+            .hero {
+                padding: 100px 40px;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .course-container {
+                grid-template-columns:
+                repeat(3,1fr);
+            }
+
+            section {
+                padding: 60px 50px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+
+        <div class="logo">
+            <div class="logo-circle">
+                C
+            </div>
+            <h2>CodeTech</h2>
+        </div>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <nav id="navMenu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Learn Programming The Smart Way</h1>
+
+        <p>
+            Join our academy and learn HTML, CSS,
+            JavaScript, Python and more from industry
+            experts.
+        </p>
+
+        <a href="#contact" class="btn">
+            Get In Touch
+        </a>
+
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses">
+
+        <h2 class="section-title">
+            Our Courses
+        </h2>
+
+        <div class="course-container">
+
+            <div class="card">
+                <h3>HTML & CSS</h3>
+                <p>
+                    Learn how to build beautiful websites
+                    from scratch.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>
+                    Add interactivity and functionality to
+                    your websites.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>
+                    Learn programming and automation using
+                    Python.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+
+        <h2 class="section-title">
+            About Us
+        </h2>
+
+        <p>
+            CodeTech Academy helps students learn
+            modern software development skills.
+            Our mission is to make technology
+            education simple, practical and
+            accessible to everyone.
+        </p>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">
+            Contact Us
+        </h2>
+
+        <p>
+            Email: info@codetech.com
+        </p>
+
+        <br>
+
+        <a href="mailto:info@codetech.com">
+            Get In Touch
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 CodeTech Academy.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+
+            let menu =
+            document.getElementById("navMenu");
+
+            if (menu.style.display === "block") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "block";
+            }
+
+        }
+    </script>
+
+</body>
+</html>
